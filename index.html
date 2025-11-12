@@ -1,0 +1,206 @@
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cáncer de Mama y Autoexploración</title>
+  <meta name="description" content="Información clara y práctica sobre el cáncer de mama y cómo realizar la autoexploración mamaria correctamente." />
+  <style>
+    :root{--pink:#e91e63;--dark:#222;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;color:var(--dark);background:#fff}
+    header{background:linear-gradient(90deg,#fff0f6, #ffeef4);padding:28px 16px;border-bottom:4px solid #ffd6e8}
+    .container{max-width:900px;margin:0 auto;padding:20px}
+    h1{margin:0 0 8px;font-size:clamp(1.6rem,3vw,2rem);color:var(--pink)}
+    p.lead{margin:0;color:var(--muted)}
+    nav{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+    .btn{background:var(--pink);color:white;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600}
+    section{padding:28px 0;border-bottom:1px solid #f3f3f3}
+    h2{color:#c2185b;margin-top:0}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    @media(min-width:760px){.grid{grid-template-columns:1fr 320px}}
+    .card{padding:16px;border:1px solid #faf0f5;border-radius:12px;background:#fff}
+    ul{padding-left:1.1rem}
+    .steps{display:grid;gap:12px}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .step .num{min-width:36px;height:36px;border-radius:50%;background:#ffd6e8;color:var(--pink);display:flex;align-items:center;justify-content:center;font-weight:700}
+    footer{padding:18px 0;text-align:center;color:var(--muted)}
+    .print{margin-left:auto}
+    /* Printable format */
+    @media print{header nav,.print{display:none}body{margin:0} .container{padding:0} }
+    /* accessibility focus */
+    a:focus,button:focus{outline:3px solid #ffd6e8;outline-offset:2px}
+    /* small infographic */
+    .infographic{background:linear-gradient(180deg,#fff,#fff);padding:12px;border-radius:10px;border:1px solid #fde8ef}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Cáncer de Mama y Autoexploración</h1>
+      <p class="lead">Guía clara y práctica para reconocer señales de alarma, factores de riesgo y cómo realizar la autoexploración mamaria paso a paso.</p>
+      <nav>
+        <a href="#que-es" class="btn">¿Qué es?</a>
+        <a href="#signos" class="btn">Signos y síntomas</a>
+        <a href="#autoexploracion" class="btn">Autoexploración</a>
+        <a href="#recursos" class="btn">Recursos</a>
+        <button class="btn print" onclick="window.print()">Imprimir página</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+
+    <section id="que-es" aria-labelledby="h-que-es">
+      <div class="grid">
+        <div>
+          <h2 id="h-que-es">¿Qué es el cáncer de mama?</h2>
+          <p>El cáncer de mama es una enfermedad que se produce cuando las células de la mama crecen de forma anormal y descontrolada. Puede presentarse en conductos, lóbulos o tejidos cercanos. Detectarlo a tiempo aumenta mucho las posibilidades de un tratamiento eficaz.</p>
+
+          <h3>Factores de riesgo</h3>
+          <ul>
+            <li>Edad avanzada (riesgo aumenta con la edad).</li>
+            <li>Antecedentes familiares de cáncer de mama o de ovario.</li>
+            <li>Mutaciones genéticas (por ejemplo, BRCA1 y BRCA2).</li>
+            <li>Exposición a estrógenos prolongada (menarquia temprana, menopausia tardía).</li>
+            <li>Tabaquismo, obesidad y consumo excesivo de alcohol.</li>
+          </ul>
+          <p><strong>Nota:</strong> tener factores de riesgo no significa que una persona vaya a desarrollar cáncer; solo aumenta la probabilidad.</p>
+        </div>
+
+        <aside class="card" aria-labelledby="h-datos">
+          <h3 id="h-datos">Datos rápidos</h3>
+          <p><strong>Detección temprana:</strong> mamografía, examen clínico y autoexploración.</p>
+          <p><strong>Edad recomendada para mamografía:</strong> consulte con su médico; las recomendaciones varían según país y antecedentes.</p>
+
+          <div class="infographic" role="img" aria-label="Icono de lazo rosa, recuerde realizar controles regulares">
+            <svg width="100%" height="100" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="#e91e63" stroke-width="6" stroke-linecap="round">
+                <path d="M30 40 C30 10,90 10,90 40 C90 70,30 70,30 40"/>
+                <path d="M90 40 C90 10,150 10,150 40 C150 70,90 70,90 40"/>
+              </g>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="signos" aria-labelledby="h-signos">
+      <h2 id="h-signos">Signos y síntomas a vigilar</h2>
+      <p>Si detectas alguno de estos cambios, consulta con un profesional de salud lo antes posible:</p>
+      <ul>
+        <li>Un bulto nuevo o engrosamiento en la mama o axila.</li>
+        <li>Cambios en la piel: enrojecimiento, hoyuelos, o aspecto de "piel de naranja".</li>
+        <li>Secreción del pezón que no sea leche materna (clara o sanguinolenta).</li>
+        <li>Retracción o cambio en la forma del pezón.</li>
+        <li>Dolor persistente en una zona de la mama.</li>
+      </ul>
+    </section>
+
+    <section id="autoexploracion" aria-labelledby="h-auto">
+      <h2 id="h-auto">Autoexploración mamaria — paso a paso</h2>
+      <p>La autoexploración no reemplaza a la mamografía ni al examen clínico profesional, pero ayuda a conocer el propio cuerpo y detectar cambios. Realízala una vez al mes, preferiblemente 3–5 días después del fin de la menstruación (si aplica).</p>
+
+      <div class="card steps" role="region" aria-label="Pasos de la autoexploración">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <strong>Observa frente a un espejo</strong>
+            <p>Coloca los brazos a los costados, luego en la cintura y finalmente levanta los brazos. Observa si hay asimetría, hundimientos, cambios en la piel o en el pezón.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <strong>Mira con las manos en la cintura</strong>
+            <p>Presiona las manos en las caderas para tensar los músculos pectorales; esto puede ayudar a evidenciar cambios sutiles.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <strong>Examina en la ducha</strong>
+            <p>Con la piel mojada y resbaladiza, usa la palma y las yemas de los dedos para palpar con movimientos circulares pequeños todo el contorno de la mama, desde la clavícula hasta la base de la mama y desde el esternón hasta la axila.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">4</div>
+          <div>
+            <strong>Palpación acostada</strong>
+            <p>Acuéstate y coloca una almohada bajo el hombro del lado que vas a examinar. Coloca el brazo detrás de la cabeza y palpa con la mano opuesta usando tres niveles de presión: superficial, medio y profundo.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">5</div>
+          <div>
+            <strong>Revisa el pezón</strong>
+            <p>Aprieta suavemente el pezón para ver si hay secreción. Nota si hay retracción o dolor localizado.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">6</div>
+          <div>
+            <strong>Revisa la axila</strong>
+            <p>Palpa la axila en busca de ganglios o masas. Los ganglios pequeñas y móviles pueden ser normales, pero cualquier masa nueva debe evaluarse.</p>
+          </div>
+        </div>
+
+        <p style="margin-top:8px;color:var(--muted)">Si encuentras algo inusual, no entres en pánico: anota tamaño, forma, movilidad y cualquier síntoma asociado (dolor, secreción) y consulta a un profesional de salud.</p>
+      </div>
+
+    </section>
+
+    <section id="prevencion" aria-labelledby="h-prevencion">
+      <h2 id="h-prevencion">Prevención y hábitos saludables</h2>
+      <ul>
+        <li>Mantén un peso saludable y realiza actividad física regularmente.</li>
+        <li>Limita el consumo de alcohol y evita el tabaco.</li>
+        <li>Sigue las recomendaciones locales para tamizaje (mamografías) y consulta si tienes antecedentes familiares.</li>
+        <li>Amamantar, cuando sea posible, se ha asociado a menor riesgo.</li>
+      </ul>
+    </section>
+
+    <section id="recursos" aria-labelledby="h-recursos">
+      <div class="grid">
+        <div>
+          <h2 id="h-recursos">Recursos y ayuda</h2>
+          <p>Organizaciones, líneas de ayuda y servicios de salud ofrecen información, apoyo y seguimiento. Busca en tu país las unidades de mastología o centros de cáncer regionales.</p>
+          <ul>
+            <li>Programa nacional de tamizaje / ministerio de salud de tu país.</li>
+            <li>Asociaciones locales de apoyo al cáncer de mama.</li>
+            <li>Grupos de apoyo psicológico y asesoría para pacientes y familiares.</li>
+          </ul>
+          <p>Si quieres, puedo adaptar esta página para incluir enlaces locales (Bolivia u otra región) y datos de contacto.</p>
+        </div>
+
+        <aside class="card">
+          <h3>Checklist rápido</h3>
+          <ul>
+            <li>Autoexploración mensual.</li>
+            <li>Examen clínico anual si tienes factores de riesgo.</li>
+            <li>Consulta ante cualquier cambio.</li>
+            <li>Pregunta por mamografía según edad y antecedentes.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Esta página ofrece información general y no sustituye la consulta médica profesional. Si sospechas que tienes un problema de salud, acude a un profesional.</p>
+      <p>&copy; <span id="year"></span> Información sobre cáncer de mama — Autoexploración</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+	
